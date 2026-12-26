@@ -1,4 +1,4 @@
-# Camera Recorder
+# CamKeep
 
 View, move and record one Wi-Fi camera on your own computer. It is a single Python script that serves a page in your web browser at `http://127.0.0.1:8765`.
 
