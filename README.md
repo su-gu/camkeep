@@ -126,3 +126,7 @@ A fixed IP address for the camera (a DHCP reservation in your router) avoids the
 - No access from a phone or another computer.
 - There are gaps in the recording when the camera or Wi-Fi drops.
 - Closing a laptop lid or shutting the computer down can stop recording.
+
+## Licence
+
+CamKeep is open source under the [MIT License](LICENSE).
